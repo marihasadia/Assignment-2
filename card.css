@@ -4,7 +4,7 @@
 }
 
 body {
-    background-color: #f8f8f8;
+    background-color: #f2f2f2;
 }
 
 .card {
@@ -15,27 +15,25 @@ body {
     box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
 }
 
-.card-image {
+.card img {
     width: 100%;
-    height: 170px;
-    background-color: #e5e7eb;
-}
-
-.card-image{
-    width: 100%;
-    height: 170px;
+    height: 180px;
+    border-radius: 12px;
 }
 
 .card-text {
     padding: 20px;
 }
 
-.label{
+.label {
     background-color: #ecebff;
     color: #5a4ae8;
     font-size: 11px;
     font-weight: bold;
-    padding: 5px 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px; 
+    padding-left: 10px;
     border-radius: 20px;
 }
 
@@ -46,7 +44,7 @@ body {
     margin-bottom: 8px;
 }
 
-.description {
+.card-text p {
     font-size: 13px;
     line-height: 19px;
     color: #666666;
