@@ -26,11 +26,11 @@ body {
     height: 170px;
 }
 
-.card-content {
+.card-text {
     padding: 20px;
 }
 
-.category {
+.label{
     background-color: #ecebff;
     color: #5a4ae8;
     font-size: 11px;
@@ -39,7 +39,7 @@ body {
     border-radius: 20px;
 }
 
-.card-content h2 {
+.card-text h2 {
     font-size: 20px;
     color: #222222;
     margin-top: 12px;
